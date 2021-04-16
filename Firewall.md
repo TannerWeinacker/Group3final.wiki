@@ -8,15 +8,15 @@ If prompted for an optional interface, just select "ENTER"
 ## Set Interface IP address
 Select Option 2 
 ### If you are setting up WAN
-Do not use DHCP, 
-Enter 10.0.17.12
-We are using a 24 bit subnet mask
-Our Upstream gateway is 10.0.17.2
-We are not using IPv6
+do not use DHCP, 
+enter 10.0.17.12
+we are using a 24 bit subnet mask
+our Upstream gateway is 10.0.17.2
+we are not using IPv6
 ### If you are setting up LAN
-Do not use DHCP
-The IP address is 172.16.1.2
-We are using 24 bit subnet mask
-There is not an upstream LAN gateway
-No to any DHCP or HTTP 
+Do not use DHCP, 
+the IP address is 172.16.1.2
+we are using 24 bit subnet mask
+there is not an upstream LAN gateway
+no to any DHCP or HTTP 
 ## Setup Wizard
