@@ -20,3 +20,14 @@ we are using 24 bit subnet mask
 there is not an upstream LAN gateway
 no to any DHCP or HTTP 
 ## Setup Wizard
+* To get to the setup wizard, go to a machine that is configured on the network with a web browser
+* Enter in the IP address for the firewall as follows: https://IPADDRESSHERE
+* Once in the default username and password will be admin, pfsense
+* From there start the setup wizard
+* Hostname: fw1-group3
+* Domain: group3.local
+* Primary DNS: 8.8.8.8
+* System Wizard:  Configure WAN Interface to the same IP and Upstream gateway you assigned before.
+* RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+* System / User Manager:  Set Root Password
+* After making sure the information is correct, everything else should be left to default.
