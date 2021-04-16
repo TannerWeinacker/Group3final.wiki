@@ -8,7 +8,7 @@ If prompted for an optional interface, just select "ENTER"
 ## Set Interface IP address
 Select Option 2 
 ### If you are setting up WAN
-Do not use DHCP
+Do not use DHCP, 
 Enter 10.0.17.12
 We are using a 24 bit subnet mask
 Our Upstream gateway is 10.0.17.2
