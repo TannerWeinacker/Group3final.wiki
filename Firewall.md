@@ -1,7 +1,7 @@
 ## Routing
 #### To assign interfaces 
 * Use input option 1
-Do not configure VLANs now
+* Do not configure VLANs now
 The WAN interface name should be changed to em0
 The LAN interface name should be changed to em1
 If prompted for an optional interface, just select "ENTER"
