@@ -8,6 +8,14 @@
 * yum install dhcp
 ## Configuring DHCP Service
 * vi /etc/dhcp/dhcpd.conf
-
+* subnet 172.16.1.0 netmask 255.255.255.0 {
+* range 172.16.1.100 172.16.1.150;
+* option domain-name "group3.local"
+* option routers 172.16.1.2
+* option broadcast-address 172.16.1.255;
+* default-lease-time 600;
+* max-lease-time 7200;
+* }
+## Starting DHCP
 * systemctl start dhcpd
 * systemctl enable dhcpd.service
