@@ -1,6 +1,4 @@
 Welcome to the Group3final wiki!
-* [[ Initial Setup ]]
-
 | System        | IP address           | Info  |
 | ------------- |:-------------:| -----:|
 | [[ Management System ]]      | 172.16.1.14 | Windows Server Domain Admin |
