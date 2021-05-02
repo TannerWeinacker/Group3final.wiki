@@ -9,8 +9,9 @@ Welcome to the Group3final wiki!
 | [[ DHCP2 ]] | 172.16.1.11      |    Centos 7 DHCP Server |
 | [[ Util ]]      | 172.16.1.15 | Centos 7 Application Server |
 | [[ Ansible Controller ]]     | 172.16.1.199      |   Ubuntu Ansible Controller |
-| [[ DFS ]]|    TBD   |    TBD |
-| [[ Docker ]]|    TBD   |   TBD |
+| [[ DFS1 ]]|   172.16.1.20   |    Distrubted File System server 1 |
+| [[ DFS2 ]]|    172.16.1.21   |    Distrubted File System server 1 |
+| [[ Docker ]]|    172.16.1.5   |   Ubuntu Docker Server |
 
 # Requirements
 * [[ rvtm ]]
