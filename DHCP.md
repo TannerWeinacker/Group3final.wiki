@@ -7,6 +7,7 @@
 ## Installing DHCP Service
 * yum install dhcp
 ## Configuring DHCP Service
+![](dhcp_config.PNG)
 * vi /etc/dhcp/dhcpd.conf
 * subnet 172.16.1.0 netmask 255.255.255.0 {
 * range 172.16.1.100 172.16.1.150;
