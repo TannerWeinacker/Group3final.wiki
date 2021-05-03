@@ -5,6 +5,7 @@
 * Select the proper adapter that will be used then right-click and select properties
 * Select the IPv4 properties and enter in the following information
 * IP address: 172.16.1.100, Subnet Mask: 255.255.255.0, Default gateway: 172.16.1.2, DNS Preferred: 172.16.1.12, DNS Alternate: 172.16.1.13
+
 ## System Configuration
 * Change the hostname of this System with either powershell or system settings
 ### Using powershell
