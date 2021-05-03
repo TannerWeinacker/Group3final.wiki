@@ -13,5 +13,6 @@
 * Let's check to make sure we are downloading from the Docker repo instead of the Ubuntu repo
 * apt-cache policy docker-ce
 * Once you verified that you are installing from the correct location lets install docker
+### Installing Docker
 * sudo apt install docker-ce
 * After docker is installed let's make sure by using systemctl status docker
