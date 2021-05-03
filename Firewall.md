@@ -18,9 +18,9 @@ Do not use DHCP,
 the IP address is 172.16.1.2
 we are using 24 bit subnet mask
 there is not an upstream LAN gateway
+no to any DHCP or HTTP 
 
 ![Firewall](https://github.com/TannerWeinacker/Group3final/blob/c47fda2a37428f739afc2c0770144d1b34bebd75/firewall.PNG)
-no to any DHCP or HTTP 
 ## Setup Wizard
 * To get to the setup wizard, go to a machine that is configured on the network with a web browser
 * Enter in the IP address for the firewall as follows: https://IPADDRESSHERE
